@@ -1,0 +1,20 @@
+{
+  "name": "beautysh",
+  "package": "beautysh",
+  "version": "1.0.0",
+  "title": "مكتبة beautysh — مكتبة beautysh للغة APL للغة APL",
+  "description": "مكتبة beautysh للغة APL. كلمات عربية للغة APL تلف حزمة beautysh.",
+  "entry": "beautysh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beautysh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beautysh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beautysh"
+}
