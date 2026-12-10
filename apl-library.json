@@ -3,7 +3,7 @@
  "package": "beautysh",
  "version": "1.0.0",
  "title": "مكتبة beautysh للغة APL",
- "description": "مكتبة beautysh للغة APL. كلمات عربية للغة APL تلف حزمة beautysh.",
+ "description": "تنسيق سكربتات bash بأسماء عربية: إعدادات التنسيق وحالته وتطبيقها.",
  "entry": "beautysh_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
